@@ -25,4 +25,4 @@ Updates from Community plugins are installed from **Settings → Community plugi
 
 ## Where recipes live
 
-The format check and the *New recipe* command use a folder named **`Recetas`** at the root of the vault. The cooking view itself works with any note, wherever it is.
+The format check and the *New recipe* command use a folder named **`Recipes`** (**`Recetas`** with Obsidian in Spanish) at the root of the vault. The cooking view itself works with any note, wherever it is.

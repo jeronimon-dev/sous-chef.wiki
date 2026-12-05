@@ -5,37 +5,39 @@ A recipe is a normal Markdown note. Sous Chef only needs **two sections**, each 
 ```markdown
 ---
 tags:
-  - receta/sopa
-comensales: 4
+  - recipe/soup
+servings: 4
 ---
 
-# Ingredientes
-## Crema
-- 1 cebolla
-- 800 g. de calabaza pelada, en trozos
-- 500 ml. de caldo de verduras
+# Ingredients
+## Soup
+- 1 onion
+- 800 g pumpkin, peeled and diced
+- 500 ml vegetable stock
 
-## Para servir
-- 100 ml. de nata para cocinar
+## To serve
+- 100 ml cooking cream
 
-# Preparación
-- Trocear la **1 cebolla** (5 s. / vel. 5 / N/A).
-- Añadir los **800 g. de calabaza** y los **500 ml. de caldo de verduras**, y cocinar (25 min. / vel. 1 / 100 ºC).
-- Dejar reposar **2-3 min.** y servir con los **100 ml. de nata**.
+# Instructions
+- Chop the **1 onion** (5 sec / speed 5 / N/A).
+- Add the **800 g pumpkin** and the **500 ml vegetable stock**, and cook (25 min / speed 1 / 100 ºC).
+- Let it rest **2-3 min** and serve with the **100 ml cooking cream**.
 
-# Notas
-- Se congela bien sin la nata.
+# Notes
+- Freezes well without the cream.
 ```
 
-[Download this example](https://jeronimon-dev.github.io/sous-chef/receta-de-ejemplo.md) and put it in your `Recetas` folder to try Sous Chef.
+[Download this example](https://jeronimon-dev.github.io/sous-chef/example-recipe.md) and put it in your `Recipes` folder to try Sous Chef. There's also a [Spanish version](https://jeronimon-dev.github.io/sous-chef/receta-de-ejemplo.md).
+
+Recipes can be written in English or Spanish, whatever the language of the interface.
 
 ## Sections
 
 | Section | Required | What it becomes |
 |---|---|---|
-| `# Ingredientes` | **Yes** | The first card, with a checkbox per ingredient. |
-| `# Preparación` | **Yes** | One card per list item. |
-| `# Notas` | No | Shown on the last card. |
+| `# Ingredients` | **Yes** | The first card, with a checkbox per ingredient. |
+| `# Instructions` | **Yes** | One card per list item. |
+| `# Notes` | No | Shown on the last card. |
 
 - Section headings must be level-1 headings (`#`).
 - Accepted headings, case and accents ignored:
@@ -62,35 +64,40 @@ comensales: 4
 
 | Property | Use |
 |---|---|
-| `comensales` | Number of servings, shown on the ingredients card. |
-| `tags` with `receta/<type>` | Recipe type. Used by the [[Format check]]. |
+| `servings` (or `comensales`) | Number of servings, shown on the ingredients card. |
+| `tags` with `recipe/<type>` (or `receta/<type>`) | Recipe type. Used by the [[Format check]]. |
 
-Recipe types recognised by the format check: `principal`, `postre`, `sopa`, `bebida`, `salsa`, `desayuno`, `dulce`, `conserva`, `guarnición`.
+Recipe types recognised by the format check:
+
+- `recipe/…`: `main`, `dessert`, `soup`, `drink`, `sauce`, `breakfast`, `sweet`, `preserve`, `side`, `starter`, `snack`, `baking`.
+- `receta/…`: `principal`, `postre`, `sopa`, `bebida`, `salsa`, `desayuno`, `dulce`, `conserva`, `guarnición`.
 
 ## Template
 
-The **Nueva receta (con la plantilla)** command creates `Recetas/Nueva receta.md` with this content:
+The **New recipe (from the template)** command creates `Recipes/New recipe.md` with this content:
 
 ```markdown
 ---
 tags:
-  - receta/
-comensales:
+  - recipe/
+servings:
 ---
 
-# Ingredientes
+# Ingredients
 - 
 
-# Preparación
+# Instructions
 - 
 
-# Notas
+# Notes
 ```
+
+With Obsidian in Spanish, it creates `Recetas/Nueva receta.md` with the Spanish headings (`Ingredientes`, `Preparación`, `Notas`), `receta/` and `comensales`.
 
 You can also copy it into your templates folder and use it with the core *Templates* plugin or with *Templater*.
 
 ## Writing tips
 
-- Repeat the quantity in each step and put it in bold: `Add the **22 g. of butter**`. You won't need to go back to the ingredient list while cooking.
+- Repeat the quantity in each step and put it in bold: `Add the **22 g butter**`. You won't need to go back to the ingredient list while cooking.
 - Keep one action per step. Short steps read better in large type.
 - Mark every time that matters, so it gets a timer ([[Timers]]).

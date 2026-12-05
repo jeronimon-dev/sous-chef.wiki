@@ -6,7 +6,7 @@ The note needs an `# Ingredientes` section and a `# Preparación` section, each 
 
 ## A step has no timer button
 
-- Check that the time is in bold **on its own**: `**35 min.**`, not `**35 min. at 180 ºC**`.
+- Check that the time is in bold **on its own**: `**35 min**`, not `**35 min at 180 ºC**`.
 - Check the unit: `min.`, `h.`, `s.` or the full word. See [[Timers]].
 - Times under 20 seconds never get a timer.
 - Run the [[Format check]]: it lists times that aren't marked.
@@ -32,7 +32,7 @@ Update to the latest version of Sous Chef. If it still happens, open an issue wi
 - **No alerts with Obsidian closed**: see above.
 - **No vibration on iPhone and iPad**: iOS doesn't allow it from Obsidian. Android phones do vibrate.
 - **Progress isn't saved between sessions**: the current step and ticked ingredients are remembered until Obsidian restarts.
-- **Interface in Spanish**: recipes may use English headings, but the interface is in Spanish for now.
+- **Interface language**: Sous Chef uses Obsidian's language (Spanish, or English for any other language). Change it in *Settings → General → Language* and reload Obsidian.
 
 ## Reporting a problem
 

@@ -1,34 +1,36 @@
 # Format check
 
-The **Revisar el formato de las recetas** command reviews your recipes and opens a list of the ones that need attention, with the reason for each. Select a recipe's name to open it.
+The **Check the format of all recipes** command reviews your recipes and opens a list of the ones that need attention, with the reason for each. Select a recipe's name to open it.
 
-**Revisar el formato de la receta actual** does the same for the open note.
+**Check the format of the current recipe** does the same for the open note.
 
 ## Which notes are checked
 
-- Notes in the `Recetas` folder.
-- Notes anywhere with a `receta/…` tag.
+- Notes in the `Recipes` or `Recetas` folder.
+- Notes anywhere with a `recipe/…` or `receta/…` tag.
 
 Skipped:
 
-- Notes tagged `referencia` (reference notes that aren't recipes).
-- Notes with *borrador* or *pasar a limpio* in their name (drafts).
+- Notes tagged `reference` or `referencia` (reference notes that aren't recipes).
+- Notes with *draft*, *borrador* or *pasar a limpio* in their name.
 - The `_templates` folder.
 
 ## What it checks
 
 | Check | Example message |
 |---|---|
-| Properties present | *No tiene frontmatter (tags y comensales).* |
-| Recipe type tag | *Falta el tag de tipo (receta/principal, receta/postre…).* |
-| Known recipe type | *Tipo de receta desconocido: «receta/».* |
-| Servings | *Falta el número de comensales.* |
-| Required sections | *Falta la sección «# Preparación» (obligatoria).* |
-| Empty sections | *La sección «# Ingredientes» está vacía.* |
-| Unmarked times | *Paso 4: «40 minutos» no está en negrita, así que no tendrá temporizador.* |
-| Thermomix notation | *Paso 2: usar «N/A» en vez de «0 ºC»…* or *…notación Thermomix incompleta…* |
-| Blank lines | *Falta una línea en blanco antes de «# Notas».* |
+| Properties present | *No frontmatter (tags and servings).* |
+| Recipe type tag | *Missing the type tag (recipe/main, recipe/dessert…).* |
+| Known recipe type | *Unknown recipe type: “recipe/”.* |
+| Servings | *Missing the number of servings.* |
+| Required sections | *Missing the “# Instructions” section (required).* |
+| Empty sections | *The “# Ingredients” section is empty.* |
+| Unmarked times | *Step 4: “40 minutes” isn't in bold, so it won't get a timer.* |
+| Thermomix notation | *Step 2: use “N/A” instead of “0 ºC”…* or *…incomplete Thermomix notation…* |
+| Blank lines | *Missing a blank line before “# Notes”.* |
 
-The blank-line rule is: one blank line **before** each heading and none **after** it. Two headings in a row (`# Ingredientes` followed by `## Crema`) are fine.
+Messages appear in Obsidian's language (English or Spanish).
+
+The blank-line rule is: one blank line **before** each heading and none **after** it. Two headings in a row (`# Ingredients` followed by `## Soup`) are fine.
 
 The format check never changes your notes. It only reports.

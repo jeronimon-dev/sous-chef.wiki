@@ -6,8 +6,8 @@ With a recipe open, use any of these:
 
 - the **chef's hat** icon in the note's header;
 - the **chef's hat** icon in the ribbon (left sidebar on desktop, menu on mobile);
-- the **Cocinar la receta actual** command;
-- **Cocinar con Sous Chef** in the note's menu, or by long-pressing the note in the file explorer.
+- the **Cook the current recipe** command;
+- **Cook with Sous Chef** in the note's menu, or by long-pressing the note in the file explorer.
 
 The cooking view opens in a new tab. If the recipe is already open in a cooking view, Sous Chef switches to it.
 

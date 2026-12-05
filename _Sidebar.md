@@ -9,4 +9,4 @@
 - [[Troubleshooting]]
 - [[Development]]
 
-[Live demo](https://jeronimon-dev.github.io/sous-chef/)
+[Live demo](https://jeronimon-dev.github.io/sous-chef/en/)

@@ -28,7 +28,7 @@ This copies `main.js`, `manifest.json` and `styles.css` to `.obsidian/plugins/so
 | `styles.css` | Styles for the cooking view and the format check. |
 | `tests/` | Tests for the parser, timers and format check (`node:test`). |
 | `docs/` | The project page, served by GitHub Pages. |
-| `docs/build.js` | Rebuilds `docs/index.html` from `page.template.html`, embedding the real `main.js` and `styles.css` to run the live demo. |
+| `docs/build.js` | Rebuilds `docs/index.html` (Spanish) and `docs/en/index.html` (English) from `page.es.html` / `page.en.html`, the shared `page.css` and `demo.js`, embedding the real `main.js` and `styles.css` to run the live demo. |
 | `scripts/install.sh` | Copies the plugin into a vault. |
 
 ## Project page
