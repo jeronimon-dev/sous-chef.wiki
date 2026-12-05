@@ -1,6 +1,6 @@
 # Development
 
-Sous Chef is plain JavaScript with no dependencies. The source is `src/main.js`; `npm run build` checks its syntax and copies it to `main.js`, the file Obsidian loads. `main.js` isn't committed: the release workflow builds it. `styles.css` is loaded as is.
+Sous Chef is plain JavaScript with no dependencies. The source is `src/sous-chef.js`; `npm run build` checks its syntax and copies it to `main.js`, the file Obsidian loads. `main.js` isn't committed: the release workflow builds it. `styles.css` is loaded as is.
 
 ## Getting started
 
@@ -25,7 +25,7 @@ This copies `main.js`, `manifest.json` and `styles.css` to `.obsidian/plugins/so
 
 | Path | Contents |
 |---|---|
-| `src/main.js` | The plugin: recipe parser, timers, keep-awake, cooking view, format check and commands. |
+| `src/sous-chef.js` | The plugin: recipe parser, timers, keep-awake, cooking view, format check and commands. |
 | `styles.css` | Styles for the cooking view and the format check. |
 | `tests/` | Tests for the parser, timers and format check (`node:test`). |
 | `docs/` | The project page, served by GitHub Pages. |
@@ -34,7 +34,7 @@ This copies `main.js`, `manifest.json` and `styles.css` to `.obsidian/plugins/so
 
 ## Project page
 
-After changing `src/main.js`, `styles.css` or the page template, rebuild the page:
+After changing `src/sous-chef.js`, `styles.css` or the page template, rebuild the page:
 
 ```bash
 npm run docs
