@@ -25,4 +25,4 @@ Updates from Community plugins are installed from **Settings → Community plugi
 
 ## Where recipes live
 
-The format check and the *New recipe* command use a folder named **`Recipes`** (**`Recetas`** with Obsidian in Spanish) at the root of the vault. The cooking view itself works with any note, wherever it is.
+Keep your recipes in a folder named **`Recipes`** or **`Recetas`** at the root of the vault (subfolders are fine). The format check only looks there, and *New recipe* creates notes there (`Recipes` in English, `Recetas` in Spanish). The cooking view itself works with any note, wherever it is. See [[Recipe format#where-to-keep-recipes|Where to keep recipes]].

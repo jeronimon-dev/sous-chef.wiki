@@ -31,6 +31,14 @@ servings: 4
 
 Recipes can be written in English or Spanish, whatever the language of the interface.
 
+## Where to keep recipes
+
+Put them in a folder named **`Recipes`** or **`Recetas`** at the root of the vault. Subfolders are fine (`Recipes/Desserts/…`).
+
+- The **cooking view** works with any note, wherever it is.
+- The **format check** for all recipes only looks inside those two folders.
+- **New recipe** creates its notes there (`Recipes` in English, `Recetas` in Spanish).
+
 ## Sections
 
 | Section | Required | What it becomes |

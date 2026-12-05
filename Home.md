@@ -18,7 +18,7 @@
 ## In 30 seconds
 
 1. Install the plugin ([[Installation]]).
-2. Write a recipe with an `# Ingredientes` section and a `# Preparación` section, each with a list ([[Recipe format]]).
+2. Write a recipe in your `Recipes` (or `Recetas`) folder, with an `# Ingredients` section and an `# Instructions` section, each with a list ([[Recipe format]]).
 3. Put times in bold — `**35-40 min**` — to get timers ([[Timers]]).
 4. Open the recipe and tap the chef's hat icon ([[Cooking view]]).
 
