@@ -6,8 +6,8 @@ The **Check the format of all recipes** command reviews your recipes and opens a
 
 ## Which notes are checked
 
-- Notes in the `Recipes` or `Recetas` folder.
-- Notes anywhere with a `recipe/…` or `receta/…` tag.
+- Notes in the `Recipes` and `Recetas` folders, subfolders included. Sous Chef doesn't go through the rest of your vault.
+- To check a recipe kept elsewhere, open it and use **Check the format of the current recipe**.
 
 Skipped:
 
