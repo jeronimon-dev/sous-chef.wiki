@@ -47,6 +47,10 @@ npm run docs
 3. Push an annotated tag named exactly as the version (for example `0.2.2`, without a `v`), with the release notes as its message: `git tag -a 0.2.2 && git push origin 0.2.2`.
 4. The *Release* workflow runs the tests, builds `main.js`, attests `main.js`, `manifest.json` and `styles.css`, and publishes the release with them.
 
+## Contributing
+
+See [CONTRIBUTING.md](https://github.com/jeronimon-dev/sous-chef/blob/main/CONTRIBUTING.md).
+
 ## Guidelines
 
 The code follows the [Obsidian plugin guidelines](https://docs.obsidian.md/Plugins/Releasing/Plugin+guidelines): no inline styles or `innerHTML`, events registered through the plugin so they're cleaned up on unload, and no network access.

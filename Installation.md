@@ -4,15 +4,17 @@ Sous Chef works on iPhone, iPad, Android and desktop. It needs Obsidian 1.5.0 or
 
 ## From Community plugins
 
-Once Sous Chef is listed in the Obsidian Community directory:
+Sous Chef is in the [Obsidian Community directory](https://community.obsidian.md/plugins/sous-chef).
 
 1. Open **Settings → Community plugins** and turn off *Restricted mode* if it's on.
 2. Select **Browse**, search for **Sous Chef** and select **Install**.
 3. Select **Enable**.
 
+You can also open [its page in the directory](https://community.obsidian.md/plugins/sous-chef) and choose *Add to Obsidian*.
+
 ## Manual installation
 
-Until then, or to try a specific version:
+To try a specific version:
 
 1. Go to the [latest release](https://github.com/jeronimon-dev/sous-chef/releases/latest) and download `main.js`, `manifest.json` and `styles.css`.
 2. In your vault, create the folder `.obsidian/plugins/sous-chef/` and put the three files in it.
