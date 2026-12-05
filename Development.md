@@ -1,6 +1,6 @@
 # Development
 
-Sous Chef is plain JavaScript with no build step and no dependencies: `main.js` and `styles.css` are the files Obsidian loads.
+Sous Chef is plain JavaScript with no dependencies. The source is `src/main.js`; `npm run build` checks its syntax and copies it to `main.js`, the file Obsidian loads. `main.js` isn't committed: the release workflow builds it. `styles.css` is loaded as is.
 
 ## Getting started
 
@@ -15,6 +15,7 @@ Node 18 or later is needed for the tests.
 ## Trying changes in a vault
 
 ```bash
+npm run build
 sh scripts/install.sh "/path/to/your/vault"
 ```
 
@@ -24,7 +25,7 @@ This copies `main.js`, `manifest.json` and `styles.css` to `.obsidian/plugins/so
 
 | Path | Contents |
 |---|---|
-| `main.js` | The plugin: recipe parser, timers, keep-awake, cooking view, format check and commands. |
+| `src/main.js` | The plugin: recipe parser, timers, keep-awake, cooking view, format check and commands. |
 | `styles.css` | Styles for the cooking view and the format check. |
 | `tests/` | Tests for the parser, timers and format check (`node:test`). |
 | `docs/` | The project page, served by GitHub Pages. |
@@ -33,7 +34,7 @@ This copies `main.js`, `manifest.json` and `styles.css` to `.obsidian/plugins/so
 
 ## Project page
 
-After changing `main.js`, `styles.css` or the page template, rebuild the page:
+After changing `src/main.js`, `styles.css` or the page template, rebuild the page:
 
 ```bash
 npm run docs
@@ -43,7 +44,8 @@ npm run docs
 
 1. Update `version` in `manifest.json` and `package.json`, and add the version to `versions.json` with the minimum Obsidian version.
 2. Commit and push.
-3. Create a GitHub release whose tag is exactly the version (for example `0.2.0`, without a `v`), and attach `main.js`, `manifest.json` and `styles.css`.
+3. Push an annotated tag named exactly as the version (for example `0.2.2`, without a `v`), with the release notes as its message: `git tag -a 0.2.2 && git push origin 0.2.2`.
+4. The *Release* workflow runs the tests, builds `main.js`, attests `main.js`, `manifest.json` and `styles.css`, and publishes the release with them.
 
 ## Guidelines
 
