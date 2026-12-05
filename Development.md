@@ -1,0 +1,50 @@
+# Development
+
+Sous Chef is plain JavaScript with no build step and no dependencies: `main.js` and `styles.css` are the files Obsidian loads.
+
+## Getting started
+
+```bash
+git clone https://github.com/jeronimon-dev/sous-chef.git
+cd sous-chef
+npm test
+```
+
+Node 18 or later is needed for the tests.
+
+## Trying changes in a vault
+
+```bash
+sh scripts/install.sh "/path/to/your/vault"
+```
+
+This copies `main.js`, `manifest.json` and `styles.css` to `.obsidian/plugins/sous-chef/` in that vault. Restart Obsidian, or disable and re-enable the plugin, to load the new version.
+
+## Project layout
+
+| Path | Contents |
+|---|---|
+| `main.js` | The plugin: recipe parser, timers, keep-awake, cooking view, format check and commands. |
+| `styles.css` | Styles for the cooking view and the format check. |
+| `tests/` | Tests for the parser, timers and format check (`node:test`). |
+| `docs/` | The project page, served by GitHub Pages. |
+| `docs/build.js` | Rebuilds `docs/index.html` from `page.template.html`, embedding the real `main.js` and `styles.css` to run the live demo. |
+| `scripts/install.sh` | Copies the plugin into a vault. |
+
+## Project page
+
+After changing `main.js`, `styles.css` or the page template, rebuild the page:
+
+```bash
+npm run docs
+```
+
+## Releasing
+
+1. Update `version` in `manifest.json` and `package.json`, and add the version to `versions.json` with the minimum Obsidian version.
+2. Commit and push.
+3. Create a GitHub release whose tag is exactly the version (for example `0.2.0`, without a `v`), and attach `main.js`, `manifest.json` and `styles.css`.
+
+## Guidelines
+
+The code follows the [Obsidian plugin guidelines](https://docs.obsidian.md/Plugins/Releasing/Plugin+guidelines): no inline styles or `innerHTML`, events registered through the plugin so they're cleaned up on unload, and no network access.

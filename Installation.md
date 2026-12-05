@@ -1,0 +1,28 @@
+# Installation
+
+Sous Chef works on iPhone, iPad, Android and desktop. It needs Obsidian 1.5.0 or later.
+
+## From Community plugins
+
+Once Sous Chef is listed in the Obsidian Community directory:
+
+1. Open **Settings → Community plugins** and turn off *Restricted mode* if it's on.
+2. Select **Browse**, search for **Sous Chef** and select **Install**.
+3. Select **Enable**.
+
+## Manual installation
+
+Until then, or to try a specific version:
+
+1. Go to the [latest release](https://github.com/jeronimon-dev/sous-chef/releases/latest) and download `main.js`, `manifest.json` and `styles.css`.
+2. In your vault, create the folder `.obsidian/plugins/sous-chef/` and put the three files in it.
+   - On iPhone and iPad, the `.obsidian` folder is hidden in the Files app. The easiest way is to copy the files from a computer to a vault that syncs to the device (iCloud, Obsidian Sync, etc.).
+3. Restart Obsidian, open **Settings → Community plugins** and enable **Sous Chef**.
+
+## Updating
+
+Updates from Community plugins are installed from **Settings → Community plugins → Check for updates**. For a manual installation, replace the three files and restart Obsidian.
+
+## Where recipes live
+
+The format check and the *New recipe* command use a folder named **`Recetas`** at the root of the vault. The cooking view itself works with any note, wherever it is.
